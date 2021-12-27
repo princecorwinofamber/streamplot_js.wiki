@@ -1,5 +1,5 @@
 ### Инструкция по использованию
-Перед тегом, в котором подклчается данная библиотека, в "<head>" разместите теги <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/nerdamer.core.js"></script>, <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Algebra.js"></script>, <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Calculus.js"></script> и <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Solve.js"></script>.
+Перед тегом, в котором подклчается данная библиотека, в теге head разместите теги <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/nerdamer.core.js"></script>, <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Algebra.js"></script>, <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Calculus.js"></script> и <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Solve.js"></script>.
 ### Классы
 1. ODESystem2d - класс для создания выражений описывающих 2х-мерные дифференциальные уравнения. Этот класс основан на библиотеке символических вычислений nerdamer и передаваемые в его конструктор формулы должны быть в формате nerdamer
     - Конструктор:
