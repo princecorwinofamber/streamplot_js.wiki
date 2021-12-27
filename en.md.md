@@ -1,5 +1,5 @@
 ### Using guide
-In order to use the library, the following tags: <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/nerdamer.core.js"></script>, <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Algebra.js"></script>, <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Calculus.js"></script> and <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Solve.js"></script> schould be included in the <head> tag before the tag that imports this library.
+In order to use the library, the following tags: <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/nerdamer.core.js"></script>, <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Algebra.js"></script>, <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Calculus.js"></script> and <script src="https://cdn.jsdelivr.net/npm/nerdamer@latest/Solve.js"></script> schould be included in the head tag before the tag that imports this library.
 ### Classes
 1. ODESystem2d - A class for two dimensional autonomous differential equations. The class is based on the nerdamer symbolic mathematics library, so the expressions should be in the nerdamer format (e.g. "x^2 + x*y - 1"). Note that multiplication should always be denoted by `*` sign, "xy" would not count as "x*y".
     - Constructor:
