@@ -1,2 +1,2 @@
-* [English](https://github.com/princecorwinofamber/streamplot_js/wiki/test_en)
-* [Russian](https://github.com/princecorwinofamber/streamplot_js/wiki/test_ru)
+* [English](https://github.com/princecorwinofamber/streamplot_js/wiki/en.md)
+* [Russian](https://github.com/princecorwinofamber/streamplot_js/wiki/ru.md)
